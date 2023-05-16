@@ -21,4 +21,4 @@ Apresenta uma interface gráfica intuitiva e fácil de usar, com as seguintes fu
 	
 Permite aos usuários visualizar todos os álbuns e selos existentes e atualizar suas informações a qualquer momento. Além disso, os usuários podem facilmente excluir um álbum ou selo que não precisam mais.
 
-A camada de Interface é responsável por apresentar as informações do software e receber as entradas do usuário. A camada que gerencia as operações do software, como criar, ler, atualizar e excluir álbuns e selos, faz a comunicação com o Json Server.
+O frontend da aplicação foi desenvolvido com Angular e o backend foi simulado pela implementação de uma API Fake, usando o JSON Server.
