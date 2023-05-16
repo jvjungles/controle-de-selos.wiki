@@ -9,14 +9,14 @@ Permite aos usuários criar, visualizar, atualizar e excluir álbuns e selos. Ca
 
 Apresenta uma interface gráfica intuitiva e fácil de usar, com as seguintes funcionalidades principais:
 
-Criar um novo Album;
-Listar todos os Albuns;
-Atualizar um Album;
-Excluir um Album;
-Adicionar um novo Selo a um Album..
-Listar todos os Selos de um Album.
-Atualizar um Selo de um Album.
-Excluir um Selo de um Album.
+* Criar um novo Album;
+* Listar todos os Albuns;
+* Atualizar um Album;
+* Excluir um Album;
+* Adicionar um novo Selo a um Album..
+* Listar todos os Selos de um Album.
+* Atualizar um Selo de um Album.
+* Excluir um Selo de um Album.
 
 	
 Permite aos usuários visualizar todos os álbuns e selos existentes e atualizar suas informações a qualquer momento. Além disso, os usuários podem facilmente excluir um álbum ou selo que não precisam mais.
