@@ -1,5 +1,3 @@
-Atividade 03 - Definição do tema do projeto
-
 Catálogo Filatélico - Selos
 
 
