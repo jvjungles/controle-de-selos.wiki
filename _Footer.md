@@ -1,2 +1,1 @@
-![image](https://github.com/jvjungles/controle-de-selos/assets/47190831/168b7f17-b649-4aed-8f68-a756b1cd3296)
-
+![image](https://github.com/jvjungles/controle-de-selos/assets/47190831/8af459a8-ab32-4afb-8df3-167e2e337016)
