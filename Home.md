@@ -22,3 +22,28 @@ Apresenta uma interface gráfica intuitiva e fácil de usar, com as seguintes fu
 Permite aos usuários visualizar todos os álbuns e selos existentes e atualizar suas informações a qualquer momento. Além disso, os usuários podem facilmente excluir um álbum ou selo que não precisam mais.
 
 O frontend da aplicação foi desenvolvido com Angular e o backend foi simulado pela implementação de uma API Fake, usando o JSON Server.
+
+## Endereço de Deploy - GitHub Pages
+
+https://jvjungles.github.io/controle-de-selos/
+
+## Protótipo
+
+https://www.figma.com/proto/XarePPgeODdsLiyjL1r02e/controle-de-selos?type=design&node-id=115-3&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=115%3A3
+
+## Informações tecnicas
+
+node v18.16.0  
+angular v16.0.0  
+json-server v0.17.3 
+
+## Manual de execução
+
+npm install
+
+npm start 
+
+or
+ 
+npm run json:server  
+ng serve
